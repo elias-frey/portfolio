@@ -37,7 +37,7 @@
         <div class="container">
             
             <!-- Image Logo -->
-            <a class="navbar-brand logo-image" href="index.html"><img src="images/logoicon.png" alt="alternative"></a>  
+            <a class="navbar-brand logo-image" href="index.html"><img src="images/logoicon.png" alt="Elias Frey home"></a>  
 
             <!-- Text Logo - Use this if you don't have a graphic logo -->
             <!-- <a class="navbar-brand logo-text page-scroll" href="index.html">Mark</a> -->
@@ -89,7 +89,7 @@
                          <i id="showTooltip" class="fa fa-envelope fa-stack-3x" style="font-size:24px"></i>
                          <div id="tooltip" class="hidden">
                              <!-- Tooltip content goes here -->
-                             Click to copy e-mail: <span id="email"><a class="email-link">frey.ilya.32@gmail.com</a></span>
+                             Click to copy e-mail: <span id="email"><a class="email-link">frey.elias@hotmail.com</a></span>
                          </div>
                          <div id="notification" class="hidden">
                              <!-- Notification content goes here -->
@@ -192,7 +192,7 @@
                     <p> The Data Science Lifecycle served as the framework for this project:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/datasciencelifecycle.jpg    " alt="alternative">
+                        <img class="img-fluid mb-3" src="images/datasciencelifecycle.jpg" alt="Data Science Lifecycle diagram">
                     </div> 
                     <hr class="section-divider">
                     <h2 class="mt-4">Data Cleaning</h2>
@@ -203,17 +203,17 @@
                     <p> An example of outliers in house prices:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/outlierssaleprice.jpg" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/outlierssaleprice.jpg" alt="Scatter plot showing outliers in house sale prices">
                     </div> 
                     <p> Removing outliers using boolean masks:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/booleanmaskoutliers.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/booleanmaskoutliers.png" alt="Python code removing outliers with boolean masks">
                     </div> 
                     <p> Managing missing values:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/managingmissing.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/managingmissing.png" alt="Python code handling missing values">
                     </div> 
                     <p> The following step involved converting string values, which are not readable by machine learning algorithms, 
                         into numerical ones. Common techniques like ordinal and one-hot encoding were applied.
@@ -221,12 +221,12 @@
                     <p> Example of ordinal encoding:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/ordinalenc.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/ordinalenc.png" alt="Python code for ordinal encoding">
                     </div> 
                     <p> And one-hot encoding, also known as 'dummies':
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/getdummies.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/getdummies.png" alt="Python code for one-hot encoding with get_dummies">
                     </div> 
                     <hr class="section-divider">
                     <h2 class="mt-4">Data Exploration</h2>
@@ -238,27 +238,27 @@
                     <p> The number of houses sold per month:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/housespermonth.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/housespermonth.png" alt="Chart of the number of houses sold per month">
                     </div> 
                     <p> And, of course, the most important part: the price. As seen in the image below, 
                         the average house price per month is inversely proportional to the number of
                          houses sold that month. This illustrates the fundamental economic law of supply and demand:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/pricespermonth.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/pricespermonth.png" alt="Chart of the average house price per month">
                     </div> 
                     <p> Another step is to assess the normality of the target data, which is the sale price.
                          It was found that house prices follow a normal distribution with 
                         a slight right skew, indicating that the data is more dispersed toward higher house prices:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/distributin.jpg" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/distributin.jpg" alt="Distribution of house sale prices">
                     </div> 
                     <p> A valuable tool for uncovering data interdependencies and trends about the business is a heatmap. 
                         The following image displays only the features most highly correlated with the sale price:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/heatmap.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/heatmap.png" alt="Heatmap of features most correlated with sale price">
                     </div> 
                     <p> From the shown heatmap, we can see that features such as 'overall quality of the finish,' 'ground living area,' 
                         and 'neighborhood' are highly 
@@ -273,7 +273,7 @@
                     <p> I used an automated method, called step-wise selection, which returns the list of best features:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/featureeng.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/featureeng.png" alt="Python code for feature selection">
                     </div> 
                     <p> As a result, only 36 out of 96 features were selected.
                     </p>
@@ -286,7 +286,7 @@
                     <p> Hyperparameter tuning is performed for each individual model. An example for Gradient Booster is shown:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/hypergradientbooster.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/hypergradientbooster.png" alt="Hyperparameter tuning of the gradient boosting model">
                     </div> 
                     <p> Received sets of hyperparameters will be used to adjust house price predictive models.
                     </p>
@@ -300,13 +300,13 @@
                         (GB) coming in a close second. Here is what the training of the model looks like, using the example of SVR:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/svrtrain.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/svrtrain.png" alt="Training the support vector regression model">
                     </div> 
                     <p> The trained SVR model can predict the final sale price of a house with an impressive average 
                         accuracy of 92%, while the maximum accuracy achieved in a good train/test split reaches 95%.
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/SVRoutput.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/SVRoutput.png" alt="Support vector regression model output">
                     </div> 
                     <p> Taking into account the irreducible error, assosiated, for example, with house price variability 
                         on the market, the achieved accuracy of SVR predicting model is close to perfect.
@@ -317,12 +317,12 @@
                         In the following scatter plot, red dots represent actual values, while blue ones represent predicted values:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/svrcompchart.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/svrcompchart.png" alt="Chart comparing model accuracy">
                     </div> 
                     <p> The similarity and accuracy of prediction is, perhaps, even more clear when comparing the numbers:
                     </p>
                     <div class="col-xl-10 offset-xl-1">
-                        <img class="img-fluid mb-3" src="images/svrcompnumb.png" alt="alternative">
+                        <img class="img-fluid mb-3" src="images/svrcompnumb.png" alt="Table comparing model accuracy scores">
                     </div> 
                     <p> To explore this project in greater detail, you are welcome to visit my 
                         <a target="_blank" href="https://github.com/user763/dataanalysis/tree/main/HousePricePrediction">
@@ -355,7 +355,7 @@
                             </a>
                         </span>
                         <span class="fa-stack">
-                            <a href="mailto:frey.ilya.32@gmail.com">
+                            <a href="mailto:frey.elias@hotmail.com">
                                 <!-- <i class="fas fa-circle fa-stack-2x"></i> -->
                                 <i class="fa fa-envelope fa-stack-3x"style="font-size:30px"></i>
                             </a>
@@ -379,7 +379,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
-                    <p class="p-small">© <a class="no-line"> 2023 Elias Frey</a></p>
+                    <p class="p-small">© 2026 Elias Frey</p>
                 </div> <!-- end of col -->
             </div> <!-- enf of row -->
         </div> <!-- end of container -->       
