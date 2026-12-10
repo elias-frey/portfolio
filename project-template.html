@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        PROJECT PAGE TEMPLATE
+        How to use: copy this file, rename it (e.g. my-project.html), and replace
+        every text marked with CHANGE. Then add the project to js/projects.js.
+        This template page itself is hidden from search engines and not linked
+        from the site.
+    -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex"> <!-- DELETE this line in your copy -->
+
+    <title>CHANGE: Project title | Elias Frey</title>
+    <meta name="description" content="CHANGE: One sentence about the project.">
+    <meta name="author" content="Elias Frey">
+
+    <meta property="og:site_name" content="Elias Frey">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="CHANGE: Project title | Elias Frey">
+    <meta property="og:description" content="CHANGE: One sentence about the project.">
+    <meta property="og:image" content="https://elias-frey.github.io/portfolio/images/CHANGE-cover.png">
+    <meta property="og:url" content="https://elias-frey.github.io/portfolio/CHANGE-file-name.html">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="css/site.css" rel="stylesheet">
+    <link rel="icon" href="images/logoicon.png">
+</head>
+<!-- CHANGE: data-project must match the "id" you give this project in js/projects.js -->
+<body data-project="CHANGE-id">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="site-header"></div>
+
+    <main id="main">
+
+        <!-- 1. Title block -->
+        <header class="project-hero">
+            <div class="container narrow">
+                <a class="back-link" href="index.html#projects">&larr; All projects</a>
+                <p class="eyebrow">CHANGE: Category, e.g. Data analysis</p>
+                <h1>CHANGE: Project title</h1>
+                <p class="lead">CHANGE: One or two sentences on what this project is and why it matters.</p>
+                <ul class="tags"><li>CHANGE: Tool 1</li><li>Tool 2</li></ul>
+            </div>
+        </header>
+
+        <!-- 2. Short overview -->
+        <div class="container narrow">
+            <h2>Project overview</h2>
+            <p>CHANGE: The data or situation you started from, and what you did with it.</p>
+        </div>
+
+        <!-- 3. Goal / Method / Result cards -->
+        <section>
+            <div class="container summary-grid">
+                <article class="summary-card reveal">
+                    <span class="num">01</span>
+                    <h3>Goal</h3>
+                    <p>CHANGE: What were you trying to achieve?</p>
+                </article>
+                <article class="summary-card reveal">
+                    <span class="num">02</span>
+                    <h3>Method</h3>
+                    <p>CHANGE: How did you approach it, and with which tools?</p>
+                </article>
+                <article class="summary-card reveal">
+                    <span class="num">03</span>
+                    <h3>Result</h3>
+                    <p>CHANGE: What came out of it? Numbers are great here.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. The write-up. Copy a <section> block for every step. -->
+        <article class="container narrow prose">
+
+            <section>
+                <h2><span class="step">Step 1</span>CHANGE: Step title</h2>
+                <p>CHANGE: Explain the step.</p>
+                <!-- A normal image. Put the file in the images folder. -->
+                <figure>
+                    <img src="images/CHANGE.png" alt="CHANGE: describe the image" loading="lazy">
+                    <figcaption>Optional caption. Delete this line if not needed.</figcaption>
+                </figure>
+            </section>
+
+            <section>
+                <h2><span class="step">Step 2</span>CHANGE: Step title</h2>
+                <p>CHANGE: Explain the step.</p>
+                <!-- A bullet list with square markers -->
+                <ul class="checklist">
+                    <li><span><strong>Point one</strong> and some detail</span></li>
+                    <li><span><strong>Point two</strong> and some detail</span></li>
+                </ul>
+                <!-- A wide image, good for full dashboards -->
+                <figure class="wide">
+                    <img src="images/CHANGE.png" alt="CHANGE: describe the image" loading="lazy">
+                </figure>
+            </section>
+
+            <!-- Optional highlighted box at the end -->
+            <div class="callout">
+                <p>CHANGE: A closing note, e.g. a link to the code on GitHub or an invitation to get in touch.</p>
+            </div>
+        </article>
+
+        <!-- 5. Previous / next project links: filled in automatically -->
+        <nav id="project-nav" class="container narrow project-nav" aria-label="More projects"></nav>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="js/projects.js"></script>
+    <script src="js/site.js"></script>
+</body>
+</html>

@@ -2,356 +2,169 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <!-- SEO Meta Tags -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- SEO -->
+    <title>Elias Frey | Portfolio</title>
     <meta name="description" content="Elias Frey: service sales specialist with an engineering background, based in Sønderborg, Denmark. CV, data projects and contact details.">
     <meta name="author" content="Elias Frey">
 
-    <!-- OG Meta Tags to improve the way the post looks when you share the page on Facebook, Twitter, LinkedIn -->
-	<meta property="og:site_name" content="Elias Frey" />
-	<meta property="og:type" content="website" />
-	<meta property="og:title" content="Elias Frey | Portfolio" />
-	<meta property="og:description" content="Service sales specialist with an engineering background. CV, data projects and contact details." />
-	<meta property="og:image" content="https://elias-frey.github.io/portfolio/images/webshop.png" />
-	<meta property="og:url" content="https://elias-frey.github.io/portfolio/" />
-	<meta name="twitter:card" content="summary_large_image"> <!-- to have large image post format in Twitter -->
+    <!-- How the page looks when shared on LinkedIn, Facebook, etc. -->
+    <meta property="og:site_name" content="Elias Frey">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Elias Frey | Portfolio">
+    <meta property="og:description" content="Service sales specialist with an engineering background. CV, data projects and contact details.">
+    <meta property="og:image" content="https://elias-frey.github.io/portfolio/images/webshop.png">
+    <meta property="og:url" content="https://elias-frey.github.io/portfolio/">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <!-- Webpage Title -->
-    <title>Elias Frey Portfolio</title>
-    
     <!-- Styles -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@600&display=swap" rel="stylesheet">
-    <link href="css/bootstrap.css" rel="stylesheet">
-    <link href="css/fontawesome-all.css" rel="stylesheet">
-	<link href="css/styles.css" rel="stylesheet">
-	
-	<!-- Favicon  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="css/site.css" rel="stylesheet">
     <link rel="icon" href="images/logoicon.png">
 </head>
-<body data-spy="scroll" data-target=".fixed-top">
-    
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
-        <div class="container">
-            
-            <!-- Image Logo -->
-            <a class="navbar-brand logo-image" href="index.html"><img src="images/logoicon.png" alt="Elias Frey home"></a>  
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-            <!-- Text Logo - Use this if you don't have a graphic logo -->
-            <!-- <a class="navbar-brand logo-text page-scroll" href="index.html">Mark</a> -->
+    <!-- Navigation bar: drawn by js/site.js -->
+    <div id="site-header"></div>
 
-            <button class="navbar-toggler p-0 border-0" type="button" data-toggle="offcanvas">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+    <main id="main">
 
-            <div class="navbar-collapse offcanvas-collapse" id="navbarsExampleDefault">
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item">
-                        <a class="nav-link page-scroll" href="#header">Home <span class="sr-only">(current)</span></a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link page-scroll" href="#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link page-scroll" href="#projects">Portfolio</a>
-                    <!-- </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="dropdown01" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Drop</a>
-                        <div class="dropdown-menu" aria-labelledby="dropdown01">
-                            <a class="dropdown-item page-scroll" href="project.html">Project Details</a>
-                            <div class="dropdown-divider"></div>
-                            <a class="dropdown-item page-scroll" href="terms.html">Terms Conditions</a>
-                            <div class="dropdown-divider"></div>
-                            <a class="dropdown-item page-scroll" href="privacy.html">Privacy Policy</a>
-                        </div>
-                    </li>> -->
-                    <li class="nav-item">
-                        <a class="nav-link page-scroll" href="#contact">Contact</a>
-                    </li>
-                </ul>
-                <span class="nav-item social-icons">
-                    <!-- <span class="fa-stack">
-                        <a href="#your-link">
-                            <i class="fas fa-circle fa-stack-2x"></i>
-                            <i class="fab fa-github fa-stack-1x"style="font-size:24px"></i>
+        <!-- Hero -->
+        <header class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow">Portfolio</p>
+                    <h1>Hi! I am Elias Frey.</h1>
+                    <p class="lead">Welcome to my data analyst portfolio!</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#projects">See my projects
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                         </a>
-                    </span> -->
-                    <span class="fa-stack">
-                        <a href="https://www.linkedin.com/in/eliasfrey" target="_blank">
-                            <!-- <i class="fas fa-circle fa-stack-2x"></i> -->
-                            <i class="fab fa-linkedin fa-stack-2x"style="font-size:24px"></i>
-                        </a>
-                    </span>
-                    <span class="fa-stack">
-                            <!-- <i class="fas fa-circle fa-stack-2x"></i> -->
-                            <i id="showTooltip" class="fa fa-envelope fa-stack-3x" style="font-size:24px"></i>
-                            <div id="tooltip" class="hidden">
-                                <!-- Tooltip content goes here -->
-                                Click to copy e-mail: <span id="email"><a class="email-link">frey.elias@hotmail.com</a></span>
-                            </div>
-                            <div id="notification" class="hidden">
-                                <!-- Notification content goes here -->
-                                Copied
-                            </div>
-                            <!-- Include JavaScript to handle the tooltip -->
-                            <script src="js/email.js"></script>
-                    </span>
-                </span>
-            </div> <!-- end of navbar-collapse -->
-        </div> <!-- end of container -->
-    </nav> <!-- end of navbar -->
-    <!-- end of navigation -->
-
-    <!-- Header -->
-    <header id="header" class="header">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="text-container">
-                        <h4 class="h4-first">Hi! I am Elias Frey.</h4>
-                        <h4 class="h4-second">Welcome to my data analyst portfolio!</h4>
-                    </div> <!-- end of text-container -->
-                    <div class="text-container"><a class="btn-solid-lg page-scroll" href="#about">Discover</a>
-                        <!-- <a class="btn-outline-lg page-scroll" href="#contact"><i class="fas fa-user"></i>Contact Me</a> --></div>
-                </div> <!-- end of col -->
-            </div> <!-- end of row -->
-        </div> <!-- end of container -->
-    </header> <!-- end of header -->
-    <!-- end of header -->
-
-    <!-- About-->
-    <div id="about" class="basic-1 bg-gray">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-41">
-                    <div class="text-container">
-                        <h2 >ABOUT ME</h2>
-                        <p>I am an Estonian living and working in Sønderborg, Denmark. I work as a Global Spare Parts Specialist 
-                            in Service Sales at Agramkow Fluid Systems, where I guide customers to the right solutions, prepare 
-                            service quotes, and represent the voice of the customer inside the company.</p>
-                        <p>Before that, I spent four years as a field service engineer at Konecranes in Estonia, troubleshooting 
-                            and repairing industrial equipment on site. That is where I learned to get customers back up and running 
-                            with minimum downtime, and to build relationships based on trust.</p>
-                        <p>I hold an MSc in Engineering, Innovation and Business from the University of Southern Denmark, 
-                            and I co-founded a start-up at the SDU incubator. I am now looking to drive business growth 
-                            in customer-facing roles.</p>
-                        <p>Data analysis is still a tool I use a lot, because it helps to make the right decision: 
-                            the data-driven decision. The projects below show some of that work.</p>
-                        <p>
-                        I am a proponent of a healthy lifestyle and like to spend my free time doing sports; 
-                        you can often find me at the local gym. Additionally, I enjoy reading books, listening to podcasts, 
-                        and exploring new interests like DJ-ing, motorcycles, embedded software, and more.
-                        </p>
-                    </div> <!-- end of text-container -->
-                </div> <!-- end of col -->
-                <!-- <div class="col-lg-4">
-                    <div class="text-container second">
-                        <div class="time">2019 - PRESENT</div>
-                        <h6>Freelance Web Developer</h6>
-                        <p>Working happily on my own web projects</p>
-                        <div class="time">2018 - 2019</div>
-                        <h6>Lead Web Developer</h6>
-                        <p>Beautiful project for a major digital agency</p>
-                    </div>  end of text-container 
-                </div> end of col -->
-                <div class="col-lg-42">
-                    <div class="text-container second">
-                        <img src="images/IMG_6912.png" alt="Photo of Elias Frey"> 
-                        <a id="openPdfButton" class="btn-solid-lg-cv" href="cv_EliasFrey.pdf" target="_blank" rel="noopener">View CV</a>
+                        <a class="btn btn-ghost" href="cv_EliasFrey.pdf" target="_blank" rel="noopener">View CV</a>
                     </div>
-                            <!-- <a class="btn-outline-lg page-scroll" href="#contact"><i class="fas fa-user"></i>Contact Me</a> -->
-                     <!-- end of text-container -->
-                </div> <!-- end of col -->
-                <!-- <div class="col-lg-4">
-                    <div class="text-container third">
-                        <div class="time">Contact Details</div>
-                        <h6>Senior Web Designer</h6>
-                        <p>Inhouse web designer for ecommerce firm</p>
-                        <div class="time">2016 - 2017</div>
-                        <h6>Junior Web Designer</h6>
-                        <p>Junior web designer for small web agency</p>
-                    </div>  end of text-container 
-                </div> -->
-            </div> <!-- end of row -->
-        </div> <!-- end of container -->
-    </div> <!-- end of basic-1 -->
-    <!-- end of about -->
-
-    <!-- Projects -->
-    <div id="projects" class="basic-3">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <h2 class="h2-heading"style="text-decoration: underline;text-underline-offset: 0.5em">PORTFOLIO</h2>
-                    <p class="p-heading">Data analysis projects using SQL, Python and Power BI.</p>
-                </div> <!-- end of col -->
-            </div> <!-- end of row -->
-        </div> <!-- end of container -->
-    </div> <!-- end of basic-3 -->
-    <!-- end of projects -->
-
-    <!-- Works -->
-    <div class="basic-4">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-4">
-                    <div class="text-container">
-                        <div class="contar">
-                            <a href="webshop.html">
-                                <img class="imge" src="images/webshop.png" alt="Webshop performance dashboard">
-                                <div class="overlay">
-                                    <div class="texa">Data Analysis:
-                                    <p style="color:white">Webshop Performance</p>
-                                    </div>
-                                </div>
-                            </a>
-                        </div> <!-- end of image-container -->
-                        <p class="project-summary">SQL and Power BI: cleaned a bicycle webshop's sales data and built a 3-page interactive dashboard covering performance, customers and products.</p>
-                    </div> <!-- end of text-container -->
-                </div> <!-- end of col -->
-                <div class="col-lg-4">
-                    <div class="text-container">
-                        <div class="contar">
-                            <a href="houseprice.html">
-                                <img class="imge" src="images/houseprice.png" alt="House price prediction project">
-                                <div class="overlay">
-                                    <div class="texa">Machine Learning:
-                                        <p style="color:white">House Price Prediction</p>
-                                    </div>
-                                </div>
-                            </a>
-                        </div> <!-- end of image-container -->
-                        <p class="project-summary">Python: cleaned and explored data on about 1,500 house sales, then trained and compared models to predict prices and find what drives them.</p>
-                    </div> <!-- end of text-container -->
-                </div> <!-- end of col -->
-                <div class="col-lg-4">
-                    <div class="text-container">
-                        <div class="contar">
-                            <a href="londonbike.html">
-                                <img class="imge" src="images/lbp.png" alt="London bike-sharing dashboard">
-                                <div class="overlay">
-                                    <div class="texa">Data Analysis:
-                                        <p style="color:white">Bike-Sharing in London</p>
-                                    </div>
-                                  </div>
-                            </a> 
-                        </div> <!-- end of image-container -->
-                        <p class="project-summary">Python and Power BI: turned two years of London bike rentals into a dashboard showing seasonal, daily and weather patterns for fleet and staff planning.</p>
-                    </div> <!-- end of text-container -->
-                </div> <!-- end of col -->
-            </div> <!-- end of row -->
-        </div> <!-- end of container -->
-    </div> <!-- end of basic-4 -->
-    <!-- end of works -->
-
-    <!-- Section Divider -->
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <hr class="section-divider">
-            </div> <!-- end of col -->
-        </div> <!-- end of row -->
-    </div> <!-- end of container -->
-    <!-- end of section divider -->
-
-    <!-- Contact -->
-    <div id="contact" class="form-1 bg-gray">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <h2 style="text-decoration: underline;text-underline-offset: 0.5em; margin-bottom: 3rem;">CONTACT DETAILS</h2>
-                    <p class="p-heading"> I am looking forward to interesting job offers or projects. To discuss these or 
-                        any other topics, please feel free to contact me by sending an email or 
-                        reaching out through LinkedIn. I am also open to relocating closer to the job location.</p>
-                    <p>E-mail: <a href="mailto:frey.elias@hotmail.com">frey.elias@hotmail.com</a></p>
-                    <p>LinkedIn: <a href="https://www.linkedin.com/in/eliasfrey" target="_blank" rel="noopener">linkedin.com/in/eliasfrey</a></p>
-                    <p>Location: Sønderborg, Denmark</p>
-                </div> <!-- end of col -->
-            </div> <!-- end of row -->
-            <div class="row">
-                <div class="col-lg-12">
-                    
-                    <!-- Contact Form -->
-                    <!-- <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" class="form-control-input" id="cname" required>
-                            <label class="label-control" for="cname">Name</label>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" class="form-control-input" id="cemail" required>
-                            <label class="label-control" for="cemail">Email</label>
-                        </div>
-                        <div class="form-group">
-                            <textarea class="form-control-textarea" id="cmessage" required></textarea>
-                            <label class="label-control" for="cmessage">Project details</label>
-                        </div>
-                        <div class="form-group">
-                            <button type="submit" class="form-control-submit-button">Submit</button>
-                        </div>
-                    </form> -->
-                    <!-- end of contact form -->
-
-                </div> <!-- end of col -->
-            </div> <!-- end of row -->
-        </div> <!-- end of container -->
-    </div> <!-- end of form-1 -->  
-    <!-- end of contact -->
-
-    <!-- Footer -->
-    <div class="footer bg-gray">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="social-container">
-                        <!-- <span class="fa-stack">
-                            <a href="#your-link">
-                                <i class="fas fa-circle fa-stack-2x"></i>
-                                <i class="fab fa-github fa-stack-1x"style="font-size:30px"></i>
-                            </a>
-                        </span> -->
-                        <span class="fa-stack">
-                            <a href="https://www.linkedin.com/in/eliasfrey" target="_blank">
-                                <!-- <i class="fas fa-circle fa-stack-2x"></i> -->
-                                <i class="fab fa-linkedin fa-stack-02x"style="font-size:30px"></i>
-                            </a>
+                    <div class="hero-meta">
+                        <span>
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                            Sønderborg, Denmark
                         </span>
-                        <span class="fa-stack">
-                            <a href="mailto:frey.elias@hotmail.com">
-                                <!-- <i class="fas fa-circle fa-stack-2x"></i> -->
-                                <i class="fa fa-envelope fa-stack-3x"style="font-size:30px"></i>
-                            </a>
+                        <span>
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>
+                            Service Sales · Engineering · Data
                         </span>
-                        <!-- <span class="fa-stack">
-                            <a href="#your-link">
-                                <i class="fas fa-circle fa-stack-2x"></i>
-                                <i class="fab fa-youtube fa-stack-1x"></i>
-                            </a>
-                        </span> -->
-                    </div> <!-- end of social-container -->
-                </div> <!-- end of col -->
-            </div> <!-- end of row -->
-        </div> <!-- end of container -->
-    </div> <!-- end of footer -->  
-    <!-- end of footer -->
+                    </div>
+                </div>
+                <div class="portrait">
+                    <img src="images/IMG_6912.png" alt="Photo of Elias Frey" width="200" height="200">
+                </div>
+            </div>
+        </header>
 
-    <!-- Copyright -->
-    <div class="copyright bg-gray">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <p class="p-small">© 2026 Elias Frey</p>
-                </div> <!-- end of col -->
-            </div> <!-- enf of row -->
-        </div> <!-- end of container -->       
-    </div> <!-- end of copyright --> 
-    <!-- end of copyright -->
-    
-    <!-- Scripts -->
-    <script src="js/jquery.min.js"></script> <!-- jQuery for Bootstrap's JavaScript plugins -->
-    <script src="js/bootstrap.min.js"></script> <!-- Bootstrap framework -->
-    <script src="js/jquery.easing.min.js"></script> <!-- jQuery Easing for smooth scrolling between anchors -->
-    <script src="js/scripts.js"></script> <!-- Custom scripts -->
+        <!-- About -->
+        <section id="about" class="section-alt">
+            <div class="container about-grid">
+                <div class="about-text reveal">
+                    <p class="eyebrow">About me</p>
+                    <h2>From the field to the customer</h2>
+                    <p>I am an Estonian living and working in Sønderborg, Denmark. I work as a Global Spare Parts Specialist
+                        in Service Sales at Agramkow Fluid Systems, where I guide customers to the right solutions, prepare
+                        service quotes, and represent the voice of the customer inside the company.</p>
+                    <p>Before that, I spent four years as a field service engineer at Konecranes in Estonia, troubleshooting
+                        and repairing industrial equipment on site. That is where I learned to get customers back up and running
+                        with minimum downtime, and to build relationships based on trust.</p>
+                    <p>I hold an MSc in Engineering, Innovation and Business from the University of Southern Denmark,
+                        and I co-founded a start-up at the SDU incubator. I am now looking to drive business growth
+                        in customer-facing roles.</p>
+                    <p>Data analysis is still a tool I use a lot, because it helps to make the right decision:
+                        the data-driven decision. The projects below show some of that work.</p>
+                    <p>I am a proponent of a healthy lifestyle and like to spend my free time doing sports;
+                        you can often find me at the local gym. Additionally, I enjoy reading books, listening to podcasts,
+                        and exploring new interests like DJ-ing, motorcycles, embedded software, and more.</p>
+                </div>
+
+                <aside class="facts reveal" aria-label="Quick facts">
+                    <dl>
+                        <div>
+                            <dt>Now</dt>
+                            <dd>Global Spare Parts Specialist, Service Sales<br>Agramkow Fluid Systems</dd>
+                        </div>
+                        <div>
+                            <dt>Before</dt>
+                            <dd>Field Service Engineer, 4 years<br>Konecranes, Estonia</dd>
+                        </div>
+                        <div>
+                            <dt>Education</dt>
+                            <dd>MSc Engineering, Innovation and Business<br>University of Southern Denmark</dd>
+                        </div>
+                        <div>
+                            <dt>Data tools</dt>
+                            <dd>SQL · Python · Power BI</dd>
+                        </div>
+                    </dl>
+                    <a class="btn btn-primary" href="cv_EliasFrey.pdf" target="_blank" rel="noopener">View CV</a>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Projects: the cards are built from js/projects.js -->
+        <section id="projects">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Portfolio</p>
+                    <h2>Selected projects</h2>
+                    <p>Data analysis projects using SQL, Python and Power BI.</p>
+                </div>
+                <div id="project-grid" class="project-grid">
+                    <noscript>
+                        <ul>
+                            <li><a href="webshop.html">Webshop Performance</a></li>
+                            <li><a href="houseprice.html">House Price Prediction</a></li>
+                            <li><a href="londonbike.html">Bike-Sharing in London</a></li>
+                        </ul>
+                    </noscript>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <div class="container">
+                <div class="contact-card reveal">
+                    <div>
+                        <p class="eyebrow">Contact</p>
+                        <h2>Let's talk</h2>
+                        <p>I am looking forward to interesting job offers or projects. To discuss these or
+                            any other topics, please feel free to contact me by sending an email or
+                            reaching out through LinkedIn. I am also open to relocating closer to the job location.</p>
+                    </div>
+                    <ul class="contact-list">
+                        <li>
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                            <a href="mailto:frey.elias@hotmail.com">frey.elias@hotmail.com</a>
+                            <button class="copy-btn" type="button" data-copy-email>Copy</button>
+                        </li>
+                        <li>
+                            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                            <a href="https://www.linkedin.com/in/eliasfrey" target="_blank" rel="noopener">linkedin.com/in/eliasfrey</a>
+                        </li>
+                        <li>
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                            <span>Sønderborg, Denmark</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer: drawn by js/site.js -->
+    <div id="site-footer"></div>
+
+    <script src="js/projects.js"></script>
+    <script src="js/site.js"></script>
 </body>
 </html>
