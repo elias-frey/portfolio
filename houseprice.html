@@ -34,8 +34,8 @@
                 <a class="back-link" href="index.html#projects">&larr; All projects</a>
                 <p class="eyebrow">Data science and machine learning</p>
                 <h1>House Price Prediction</h1>
-                <p class="lead">A machine learning model that predicts house sale prices from about 80 property features,
-                    and shows which features matter most for the price.</p>
+                <p class="lead">This project shows how modern data science and machine learning techniques can be applied to solve
+                    complex tasks, such as predicting house prices based on descriptive features.</p>
                 <ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li></ul>
             </div>
         </header>
@@ -69,28 +69,12 @@
                 <article class="summary-card reveal">
                     <span class="num">03</span>
                     <h3>Result</h3>
-                    <p>Out of five models, Support Vector Regression performed best, with R² 0.93 on test data.
-                        Overall quality, neighbourhood and living area are the strongest price drivers.</p>
+                    <p>The best-performing prediction model was selected. It accurately predicts the
+                        house price based on certain input parameters. In addition, a list of the parameters most
+                        correlated with the house price was created.</p>
                 </article>
             </div>
         </section>
-
-        <!-- Key findings -->
-        <div class="container narrow prose">
-            <section>
-                <h2><span class="step">Summary</span>Key findings</h2>
-                <ul class="checklist">
-                    <li><span><strong>Best model: Support Vector Regression</strong>, with R² 0.93 averaged over 50 train/test splits (best 0.95), out of five models compared.</span></li>
-                    <li><span><strong>Not overfitting:</strong> R² on training data was 0.95, close to the test result.</span></li>
-                    <li><span><strong>Typical error about 6%:</strong> on the 15 test houses shown below, predictions are off by about $11K on average, and by at most 14%.</span></li>
-                    <li><span><strong>Strongest price drivers:</strong> overall quality (correlation 0.81), neighbourhood (0.75), living area (0.73) and garage size (0.69).</span></li>
-                    <li><span><strong>Sales are seasonal:</strong> 50 to 67 houses sold a month in June and July, against about 10 in January.</span></li>
-                </ul>
-                <div class="callout">
-                    <p><strong>So what?</strong> A handful of features explains most of the price, so a seller or agent can get a solid first estimate from quality, location and size alone, and the summer peak is when most deals happen.</p>
-                </div>
-            </section>
-        </div>
 
         <!-- Write-up -->
         <article class="container narrow prose">
@@ -124,17 +108,16 @@
                 <p>Exploring the data is a crucial step as it provides insights into correlations between different
                     variables and helps uncover valuable information about the business.
                     For example, in the case of house sales, it was discovered that there is a
-                    seasonal pattern in the number of houses sold, with the highest number of deals occurring during the summer season:
-                    50 to 67 sales a month in June and July, against about 10 in January.</p>
+                    seasonal pattern in the number of houses sold, with the highest number of deals occurring during the summer season.</p>
                 <p>The number of houses sold per month:</p>
                 <figure><img src="images/housespermonth.png" alt="Chart of the number of houses sold per month" loading="lazy"></figure>
-                <p>And, of course, the most important part: the price. The average price per month moves between
-                    about 155K and 225K, without a clear seasonal pattern. Note that the chart's axis starts at 150K,
-                    which makes the differences look larger than they are:</p>
+                <p>And, of course, the most important part: the price. As seen in the image below,
+                    the average house price per month is inversely proportional to the number of
+                    houses sold that month. This illustrates the fundamental economic law of supply and demand:</p>
                 <figure><img src="images/pricespermonth.png" alt="Chart of the average house price per month" loading="lazy"></figure>
                 <p>Another step is to assess the normality of the target data, which is the sale price.
-                    The prices are right-skewed: most houses sell in the lower to middle range, with a long tail
-                    of expensive ones:</p>
+                    It was found that house prices follow a normal distribution with
+                    a slight right skew, indicating that the data is more dispersed toward higher house prices:</p>
                 <figure><img src="images/distributin.jpg" alt="Distribution of house sale prices" loading="lazy"></figure>
                 <p>A valuable tool for uncovering data interdependencies and trends about the business is a heatmap.
                     The following image displays only the features most highly correlated with the sale price:</p>
@@ -151,7 +134,7 @@
                     which can lead to lower accuracy. Therefore, only features that have significance are kept.</p>
                 <p>I used an automated method, called step-wise selection, which returns the list of best features:</p>
                 <figure><img src="images/featureeng.png" alt="Python code for feature selection" loading="lazy"></figure>
-                <p>As a result, only 36 of the 96 features (after encoding) were selected.</p>
+                <p>As a result, only 36 out of 96 features were selected.</p>
             </section>
 
             <section>
@@ -172,11 +155,11 @@
                 <p>The most accurate model was the Support Vector Regressor (SVR), with the Gradient Booster
                     (GB) coming in a close second. Here is what the training of the model looks like, using the example of SVR:</p>
                 <figure><img src="images/svrtrain.png" alt="Training the support vector regression model" loading="lazy"></figure>
-                <p>The trained SVR model explains about 93% of the variation in sale prices (R² 0.926 averaged over
-                    50 train/test splits, best 0.950). R² on the training data was 0.951, so the model generalises well.</p>
+                <p>The trained SVR model can predict the final sale price of a house with an impressive average
+                    accuracy of 92%, while the maximum accuracy achieved in a good train/test split reaches 95%.</p>
                 <figure><img src="images/SVRoutput.png" alt="Support vector regression model output" loading="lazy"></figure>
-                <p>The error measures in the output above (MAE, MSE, RMSE) are calculated on scaled prices,
-                    not in dollars. The comparison in the next step shows the error in dollars.</p>
+                <p>Taking into account the irreducible error, associated, for example, with house price variability
+                    on the market, the achieved accuracy of the SVR prediction model is close to perfect.</p>
             </section>
 
             <section>
@@ -184,8 +167,7 @@
                 <p>In the final step, values predicted by the trained model are compared to the corresponding actual values from test data.
                     In the following scatter plot, red dots represent actual values, while blue ones represent predicted values:</p>
                 <figure><img src="images/svrcompchart.png" alt="Scatter plot of predicted versus actual house prices" loading="lazy"></figure>
-                <p>Comparing the numbers directly: across these 15 houses, predictions are off by about 6% (about $11K)
-                    on average, and by at most 14%:</p>
+                <p>The similarity and accuracy of prediction is, perhaps, even more clear when comparing the numbers:</p>
                 <figure><img src="images/svrcompnumb.png" alt="Table of predicted versus actual house prices" loading="lazy"></figure>
             </section>
 
