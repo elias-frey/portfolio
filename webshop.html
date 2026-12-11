@@ -44,7 +44,9 @@
         <!-- Overview -->
         <div class="container narrow">
             <h2>Project overview</h2>
-            <p>The webshop's sales, customer and product data sits in SQL Server. I cleaned and transformed it with SQL, then built the report in Power BI.</p>
+            <p>The database containing information about bicycle webshop transactions,
+                clients, and other descriptive data is stored in SQL Server. Using a series of SQL scripts, data was validated, cleaned,
+                and transformed, after which it was exported to Power BI for visualization purposes.</p>
         </div>
 
         <!-- Goal / Method / Result -->
@@ -53,12 +55,15 @@
                 <article class="summary-card reveal">
                     <span class="num">01</span>
                     <h3>Goal</h3>
-                    <p>Give the sales team and management one place to see webshop performance, customers and best-selling products.</p>
+                    <p>Create an interactive interface for the sales department and strategic
+                        decision-makers that provides an overview of the webshop's
+                        performance and includes insights into the client base and the most demanded products.</p>
                 </article>
                 <article class="summary-card reveal">
                     <span class="num">02</span>
                     <h3>Method</h3>
-                    <p>SQL scripts to select and clean the data, then a Power BI data model, DAX measures and a 3-page report.</p>
+                    <p>The data, stored on SQL Server, is managed through a series of SQL scripts before being exported
+                        to Power BI, where further analysis and design of a dashboard is done.</p>
                 </article>
                 <article class="summary-card reveal">
                     <span class="num">03</span>
@@ -91,39 +96,66 @@
 
             <section>
                 <h2><span class="step">SQL</span>Data selection</h2>
-                <p>From a large database, I selected only the tables the report needs and cleaned each one with an SQL script, like this one:</p>
+                <p>The first step was to select the data that is necessary for the report.</p>
+                <p>From a large database, only a few data tables were selected and processed with the help of SQL
+                    scripts, as stated above. Here is an example of how one of the datasets was managed with SQL script:</p>
                 <figure><img src="images/SQL_script_example.png" alt="SQL script example for data selection" loading="lazy"></figure>
-                <p>The outputs were saved as separate tables and imported into Power BI.</p>
+                <p>Similar procedures were done for all other selected data tables.
+                    The outputs of these SQL scripts were then saved as separate data tables and imported into Power BI.</p>
             </section>
 
             <section>
                 <h2><span class="step">Power BI</span>Data model</h2>
-                <p>In Power BI, I connected the tables into this data model. The separate table on the right holds the DAX measures:</p>
+                <p>After importing the data tables into Power BI, the next step was to establish
+                    connections between them. These connections determine how data is
+                    transmitted. Upon completion, I arrived at the following data model:</p>
                 <figure><img src="images/powerbi_model.jpg" alt="Power BI data model" loading="lazy"></figure>
+                <p>The unconnected table on the right represents some of the additional "measures"
+                    I took for the project.</p>
             </section>
 
             <section>
                 <h2><span class="step">Power BI</span>Measures in DAX</h2>
-                <p>The measures are written in DAX. This one calculates the cost of stock that customers never ordered:</p>
+                <p>As mentioned earlier, the 'Key Measures' table represents the calculations necessary
+                    to uncover hidden patterns in the data. These measures are essentially complex functions
+                    and are written in the DAX programming language.</p>
+                <p>Here's an example of one of my calculations, which represents the total investment made
+                    for purchasing product inventory that was never ordered by customers:</p>
                 <figure><img src="images/DAX_example.png" alt="DAX measure example" loading="lazy"></figure>
+                <p>Once the tables are interconnected and the calculations are ready,
+                    all that's left to do is create an interactive, easy-to-understand report.</p>
             </section>
 
             <section>
                 <h2><span class="step">Dashboard</span>Overview</h2>
-                <p>Each of the three pages has a navigation menu on the left and date filters at the top. The overview page, here filtered to January to June 2022, shows sales against budget, sales by market and category, and order and customer counts:</p>
+                <p>The report comprises three dashboard pages. Each dashboard includes a
+                    navigation menu that facilitates seamless transitions between pages.
+                    Additionally, each page is equipped with filters
+                    that enable the selection of a specific data period for the entire dashboard in a user-friendly manner.</p>
+                <p>The initial page of the report is titled 'Overview.' The navigation menu is positioned on
+                    the left side of the page, with date filters located at the top. Here is how it looks:</p>
                 <figure class="wide"><img src="images/dashboard_overview.jpg" alt="Power BI dashboard: overview page" loading="lazy"></figure>
+                <p>As we can observe, the 'Overview' page is currently selected in the navigation menu, along with the months
+                    of January to June 2022 in the date filters. The 'Overview' page provides key figures related to the webshop's
+                    performance, including total sales, markets breakdown, top-selling products, and more.</p>
             </section>
 
             <section>
                 <h2><span class="step">Dashboard</span>Customer details</h2>
-                <p>The customer page shows average revenue per customer, buyer personas, top customers and new customers per month. Two extra slicers filter by country and product category:</p>
+                <p>Another page of the report is dedicated to information about webshop customers:</p>
                 <figure class="wide"><img src="images/dashboard_customer.jpg" alt="Power BI dashboard: customer details page" loading="lazy"></figure>
+                <p>On the customer details page, KPIs such as Average Revenue per Customer are presented,
+                    along with buyer personas, top customers and new customers per month by country.</p>
+                <p>In addition, just below the navigation menu, I added two new slicers. They allow for
+                    narrowing down the investigation to a specific country and/or product category.</p>
             </section>
 
             <section>
                 <h2><span class="step">Dashboard</span>Product details</h2>
-                <p>The product page shows the most ordered products, orders per month by category, and the size of the product range:</p>
+                <p>Lastly, a page dedicated to the variety of products:</p>
                 <figure class="wide"><img src="images/dashboard_product.jpg" alt="Power BI dashboard: product details page" loading="lazy"></figure>
+                <p>On the product details page, you'll find information on popular products and the revenue they've generated.
+                    This page also showcases the variety of products available in different categories.</p>
             </section>
 
             <div class="callout">

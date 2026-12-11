@@ -41,6 +41,7 @@
             '<nav class="site-nav" aria-label="Main">' +
             '<div class="container">' +
             '<a class="brand" href="index.html"><img src="images/logo-ef.svg" alt="" width="40" height="31">' + esc(SITE.name) + '</a>' +
+            '<button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode">' + ICONS.moon + ICONS.sun + '</button>' +
             '<button class="icon-btn nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">' + ICONS.menu + '</button>' +
             '<ul class="nav-links">' +
             '<li><a href="index.html#top">Home</a></li>' +
@@ -49,7 +50,6 @@
             '<li><a href="index.html#contact">Contact</a></li>' +
             '</ul>' +
             '<div class="nav-social">' +
-            '<button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode">' + ICONS.moon + ICONS.sun + '</button>' +
             '<a class="icon-btn" href="' + esc(SITE.linkedin) + '" target="_blank" rel="noopener" aria-label="LinkedIn">' + ICONS.linkedin + '</a>' +
             '<button class="icon-btn" type="button" data-copy-email aria-label="Copy e-mail address" title="Copy e-mail: ' + esc(SITE.email) + '">' + ICONS.mail + '</button>' +
             '</div>' +

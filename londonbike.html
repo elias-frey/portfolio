@@ -44,7 +44,9 @@
         <!-- Overview -->
         <div class="container narrow">
             <h2>Project overview</h2>
-            <p>Rental records from London between March 2015 and October 2016 (about 20 months), with the time and weather of each rental.</p>
+            <p>The source data for this project comprises historical records of bicycle rental transactions that occurred
+                in London between March 2015 and October 2016, about 20 months. This dataset carries detailed information about the time the rental deal occurred
+                and under which weather conditions.</p>
         </div>
 
         <!-- Goal / Method / Result -->
@@ -53,12 +55,14 @@
                 <article class="summary-card reveal">
                     <span class="num">01</span>
                     <h3>Goal</h3>
-                    <p>Show when, and in what conditions, people rent bikes, to help plan the fleet, maintenance and staff.</p>
+                    <p>The goal is to present the collected data in a way that effectively communicates valuable insights,
+                        which can be leveraged to improve the operational efficiency of the business.</p>
                 </article>
                 <article class="summary-card reveal">
                     <span class="num">02</span>
                     <h3>Method</h3>
-                    <p>Python for data preparation, Power BI for the dashboard.</p>
+                    <p>In this data analysis project, I employ Python for data preparation and
+                        utilize Power BI for data visualization.</p>
                 </article>
                 <article class="summary-card reveal">
                     <span class="num">03</span>
@@ -91,20 +95,25 @@
 
             <section>
                 <h2><span class="step">Python</span>Data preparation</h2>
-                <p>I cleaned and explored the raw data in Python before visualising it. A sample of the raw data:</p>
+                <p>Before the data can be used for visualization, a considerable
+                    amount of work must be done on data mining, cleaning, and exploration.</p>
+                <p>Here is a sample of the initial data imported into Python for data preparation:</p>
                 <figure><img src="images/londonbikesourcedata.png" alt="Sample of the raw London bike-sharing data in Python" loading="lazy"></figure>
             </section>
 
             <section>
                 <h2><span class="step">Power BI</span>Dashboard</h2>
-                <p>In Power BI, I built an interactive dashboard that shows:</p>
+                <p>After completing all preparations, the data was exported to Power BI
+                    for in-depth analysis and visualization. The resulting interactive dashboard highlights:</p>
                 <ul class="checklist">
                     <li><span><strong>Seasonal patterns</strong> in bike-sharing</span></li>
                     <li><span><strong>Peak rental hours</strong> during the day</span></li>
                     <li><span><strong>Share of rentals</strong> by weather condition</span></li>
                     <li><span><strong>Rental activity distribution</strong> throughout the week</span></li>
                 </ul>
-                <p>Users can pick any time period or drill into details, such as Fridays between 17:00 and 18:00:</p>
+                <p>The dashboard enables users to choose specific time periods of interest or access
+                    details about specific categories
+                    (e.g., bicycle rentals on Fridays between 17:00-18:00). Here's a preview of the dashboard:</p>
                 <figure class="wide"><img src="images/londonbikedash.png" alt="Power BI dashboard of London bike-sharing rentals" loading="lazy"></figure>
             </section>
         </article>
