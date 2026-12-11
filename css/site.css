@@ -5,18 +5,18 @@
    ========================================================================== */
 
 :root {
-    --bg: #f6f7fb;
-    --surface: #ffffff;
-    --surface-2: #eef1f8;
-    --text: #0f172a;
-    --muted: #526077;
-    --border: #e2e6ef;
+    --bg: #f8f5ef;
+    --surface: #fffdf9;
+    --surface-2: #f1ece3;
+    --text: #1c1917;
+    --muted: #5f5850;
+    --border: #e7e0d4;
     --accent: #1f4fd1;
     --accent-strong: #163ba3;
     --accent-soft: #e7edff;
     --on-accent: #ffffff;
-    --shadow-sm: 0 1px 2px rgba(15, 23, 42, .06);
-    --shadow-md: 0 10px 30px -12px rgba(15, 23, 42, .18);
+    --shadow-sm: 0 1px 2px rgba(41, 30, 18, .06);
+    --shadow-md: 0 10px 30px -12px rgba(41, 30, 18, .18);
     --radius: 16px;
     --radius-sm: 10px;
     --container: 1120px;
