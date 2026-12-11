@@ -34,9 +34,8 @@
                 <a class="back-link" href="index.html#projects">&larr; All projects</a>
                 <p class="eyebrow">Data analysis</p>
                 <h1>Bike-Sharing in London</h1>
-                <p class="lead">This project serves as an example of how data analysis can transform raw data into
-                    valuable insights about the business, uncovering trends and
-                    patterns that assist decision-makers and consequently enhance the overall efficiency of the venture.</p>
+                <p class="lead">17 million London bike rentals turned into a dashboard that shows when demand peaks,
+                    and when there is room for maintenance and lower staffing.</p>
                 <ul class="tags"><li>Python</li><li>Power BI</li></ul>
             </div>
         </header>
@@ -45,7 +44,7 @@
         <div class="container narrow">
             <h2>Project overview</h2>
             <p>The source data for this project comprises historical records of bicycle rental transactions that occurred
-                in London over a two-year period. This dataset carries detailed information about the time the rental deal occurred
+                in London between March 2015 and October 2016, about 20 months. This dataset carries detailed information about the time the rental deal occurred
                 and under which weather conditions.</p>
         </div>
 
@@ -67,11 +66,28 @@
                 <article class="summary-card reveal">
                     <span class="num">03</span>
                     <h3>Result</h3>
-                    <p>The resulting dashboard unveils insights that can be taken into consideration when determining the fleet size
-                        for bicycle rentals, scheduling maintenance, and managing other assets, including the workforce.</p>
+                    <p>A dashboard showing clear weekday commuter peaks and winter demand at roughly half of summer,
+                        which supports decisions on fleet size, maintenance timing and staffing.</p>
                 </article>
             </div>
         </section>
+
+        <!-- Key findings -->
+        <div class="container narrow prose">
+            <section>
+                <h2><span class="step">Summary</span>Key findings</h2>
+                <ul class="checklist">
+                    <li><span><strong>17.17M rentals</strong> from 4 March 2015 to 25 October 2016, about 28.6K a day on average.</span></li>
+                    <li><span><strong>Commuter peaks:</strong> demand is highest around 08:00 and 17:00 to 18:00, and close to zero overnight.</span></li>
+                    <li><span><strong>Weekdays are busier:</strong> 27K to 30K rentals a day from Monday to Friday (Thursday is the busiest), against about 23K at weekends. Sunday is 76% of Thursday.</span></li>
+                    <li><span><strong>Strong seasonality:</strong> summer days run about 30K to 45K rentals, winter days about 15K to 25K, so winter demand is roughly half.</span></li>
+                    <li><span><strong>One-off spikes:</strong> two days in July and August 2015 reached about 73K and 65K rentals, far above normal. Events like these are worth tracing to their cause, as they show how quickly demand can surge.</span></li>
+                </ul>
+                <div class="callout">
+                    <p><strong>So what?</strong> Plan maintenance and fleet rebalancing for nights, weekends and winter, when demand is low, and have the full fleet and staff ready for the weekday commuter peaks. The same thinking applies to planning field service capacity and spare parts around predictable demand.</p>
+                </div>
+            </section>
+        </div>
 
         <!-- Write-up -->
         <article class="container narrow prose">
@@ -91,7 +107,7 @@
                 <ul class="checklist">
                     <li><span><strong>Seasonal patterns</strong> in bike-sharing</span></li>
                     <li><span><strong>Peak rental hours</strong> during the day</span></li>
-                    <li><span><strong>Optimal weather conditions</strong> for bicycle rentals</span></li>
+                    <li><span><strong>Share of rentals</strong> by weather condition</span></li>
                     <li><span><strong>Rental activity distribution</strong> throughout the week</span></li>
                 </ul>
                 <p>The dashboard enables users to choose specific time periods of interest or access
