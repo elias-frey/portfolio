@@ -322,7 +322,8 @@ section { padding-block: clamp(3.5rem, 8vw, 6rem); }
 .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
 .js .reveal.visible { opacity: 1; transform: none; }
 
-/* Light / dark switch in the menu bar */
+/* Light / dark switch, next to the name in the menu bar */
+.site-nav .theme-toggle { margin-left: -1rem; }
 .theme-toggle .icon-sun { display: none; }
 .dark-ui .theme-toggle .icon-sun { display: block; }
 .dark-ui .theme-toggle .icon-moon { display: none; }
