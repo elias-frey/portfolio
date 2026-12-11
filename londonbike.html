@@ -19,6 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
     <link href="css/site.css" rel="stylesheet">
     <link rel="icon" href="images/logoicon.png">
 </head>
@@ -34,9 +35,8 @@
                 <a class="back-link" href="index.html#projects">&larr; All projects</a>
                 <p class="eyebrow">Data analysis</p>
                 <h1>Bike-Sharing in London</h1>
-                <p class="lead">This project serves as an example of how data analysis can transform raw data into
-                    valuable insights about the business, uncovering trends and
-                    patterns that assist decision-makers and consequently enhance the overall efficiency of the venture.</p>
+                <p class="lead">17 million London bike rentals turned into a dashboard that shows when demand peaks,
+                    and when there is room for maintenance and lower staffing.</p>
                 <ul class="tags"><li>Python</li><li>Power BI</li></ul>
             </div>
         </header>
@@ -44,9 +44,7 @@
         <!-- Overview -->
         <div class="container narrow">
             <h2>Project overview</h2>
-            <p>The source data for this project comprises historical records of bicycle rental transactions that occurred
-                in London over a two-year period. This dataset carries detailed information about the time the rental deal occurred
-                and under which weather conditions.</p>
+            <p>Rental records from London between March 2015 and October 2016 (about 20 months), with the time and weather of each rental.</p>
         </div>
 
         <!-- Goal / Method / Result -->
@@ -55,48 +53,58 @@
                 <article class="summary-card reveal">
                     <span class="num">01</span>
                     <h3>Goal</h3>
-                    <p>The goal is to present the collected data in a way that effectively communicates valuable insights,
-                        which can be leveraged to improve the operational efficiency of the business.</p>
+                    <p>Show when, and in what conditions, people rent bikes, to help plan the fleet, maintenance and staff.</p>
                 </article>
                 <article class="summary-card reveal">
                     <span class="num">02</span>
                     <h3>Method</h3>
-                    <p>In this data analysis project, I employ Python for data preparation and
-                        utilize Power BI for data visualization.</p>
+                    <p>Python for data preparation, Power BI for the dashboard.</p>
                 </article>
                 <article class="summary-card reveal">
                     <span class="num">03</span>
                     <h3>Result</h3>
-                    <p>The resulting dashboard unveils insights that can be taken into consideration when determining the fleet size
-                        for bicycle rentals, scheduling maintenance, and managing other assets, including the workforce.</p>
+                    <p>A dashboard showing clear weekday commuter peaks and winter demand at roughly half of summer,
+                        which supports decisions on fleet size, maintenance timing and staffing.</p>
                 </article>
             </div>
         </section>
+
+        <!-- Key findings -->
+        <div class="container narrow prose">
+            <section>
+                <h2><span class="step">Summary</span>Key findings</h2>
+                <ul class="checklist">
+                    <li><span><strong>17.17M rentals</strong> from 4 March 2015 to 25 October 2016, about 28.6K a day on average.</span></li>
+                    <li><span><strong>Commuter peaks:</strong> demand is highest around 08:00 and 17:00 to 18:00, and close to zero overnight.</span></li>
+                    <li><span><strong>Weekdays are busier:</strong> 27K to 30K rentals a day from Monday to Friday (Thursday is the busiest), against about 23K at weekends. Sunday is 76% of Thursday.</span></li>
+                    <li><span><strong>Strong seasonality:</strong> summer days run about 30K to 45K rentals, winter days about 15K to 25K, so winter demand is roughly half.</span></li>
+                    <li><span><strong>One-off spikes:</strong> two days in July and August 2015 reached about 73K and 65K rentals, far above normal. Events like these are worth tracing to their cause, as they show how quickly demand can surge.</span></li>
+                </ul>
+                <div class="callout">
+                    <p><strong>So what?</strong> Plan maintenance and fleet rebalancing for nights, weekends and winter, when demand is low, and have the full fleet and staff ready for the weekday commuter peaks. The same thinking applies to planning field service capacity and spare parts around predictable demand.</p>
+                </div>
+            </section>
+        </div>
 
         <!-- Write-up -->
         <article class="container narrow prose">
 
             <section>
                 <h2><span class="step">Python</span>Data preparation</h2>
-                <p>Before the data can be used for visualization, a considerable
-                    amount of work must be done on data mining, cleaning, and exploration.</p>
-                <p>Here is a sample of the initial data imported into Python for data preparation:</p>
+                <p>I cleaned and explored the raw data in Python before visualising it. A sample of the raw data:</p>
                 <figure><img src="images/londonbikesourcedata.png" alt="Sample of the raw London bike-sharing data in Python" loading="lazy"></figure>
             </section>
 
             <section>
                 <h2><span class="step">Power BI</span>Dashboard</h2>
-                <p>After completing all preparations, the data was exported to Power BI
-                    for in-depth analysis and visualization. The resulting interactive dashboard highlights:</p>
+                <p>In Power BI, I built an interactive dashboard that shows:</p>
                 <ul class="checklist">
                     <li><span><strong>Seasonal patterns</strong> in bike-sharing</span></li>
                     <li><span><strong>Peak rental hours</strong> during the day</span></li>
-                    <li><span><strong>Optimal weather conditions</strong> for bicycle rentals</span></li>
+                    <li><span><strong>Share of rentals</strong> by weather condition</span></li>
                     <li><span><strong>Rental activity distribution</strong> throughout the week</span></li>
                 </ul>
-                <p>The dashboard enables users to choose specific time periods of interest or access
-                    details about specific categories
-                    (e.g., bicycle rentals on Fridays between 17:00-18:00). Here's a preview of the dashboard:</p>
+                <p>Users can pick any time period or drill into details, such as Fridays between 17:00 and 18:00:</p>
                 <figure class="wide"><img src="images/londonbikedash.png" alt="Power BI dashboard of London bike-sharing rentals" loading="lazy"></figure>
             </section>
         </article>

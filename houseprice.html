@@ -19,6 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
     <link href="css/site.css" rel="stylesheet">
     <link rel="icon" href="images/logoicon.png">
 </head>
@@ -34,8 +35,8 @@
                 <a class="back-link" href="index.html#projects">&larr; All projects</a>
                 <p class="eyebrow">Data science and machine learning</p>
                 <h1>House Price Prediction</h1>
-                <p class="lead">This project shows how modern data science and machine learning techniques can be applied to solve
-                    complex tasks, such as predicting house prices based on descriptive features.</p>
+                <p class="lead">A machine learning model that predicts house sale prices from about 80 property features,
+                    and shows which features matter most for the price.</p>
                 <ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li></ul>
             </div>
         </header>
@@ -43,10 +44,7 @@
         <!-- Overview -->
         <div class="container narrow">
             <h2>Project overview</h2>
-            <p>The dataset I worked on for this project contains information about nearly 1,500
-                house deals. Each deal includes the final house price along with 80 additional
-                descriptive parameters that provide detailed information about the property and the
-                transaction.</p>
+            <p>About 1,500 house sales, each with the sale price and 80 descriptive features about the property and the deal.</p>
         </div>
 
         <!-- Goal / Method / Result -->
@@ -55,26 +53,38 @@
                 <article class="summary-card reveal">
                     <span class="num">01</span>
                     <h3>Goal</h3>
-                    <p>The main objective is to predict house prices based on the descriptive parameters with
-                        the highest possible accuracy. The secondary goal is to find the most influential parameters
-                        that affect the end price.</p>
+                    <p>Predict house prices as accurately as possible, and find which features drive the price.</p>
                 </article>
                 <article class="summary-card reveal">
                     <span class="num">02</span>
                     <h3>Method</h3>
-                    <p>The project is structured according to the Data Science Lifecycle. Advanced data science and
-                        machine learning techniques were applied in order to reach the objectives and train the prediction model.
-                        The code is written in Python.</p>
+                    <p>Following the Data Science Lifecycle in Python: cleaning, exploration, feature selection and tuning, then comparing five models.</p>
                 </article>
                 <article class="summary-card reveal">
                     <span class="num">03</span>
                     <h3>Result</h3>
-                    <p>The best-performing prediction model was selected. It accurately predicts the
-                        house price based on certain input parameters. In addition, a list of the parameters most
-                        correlated with the house price was created.</p>
+                    <p>Out of five models, Support Vector Regression performed best, with R² 0.93 on test data.
+                        Overall quality, neighbourhood and living area are the strongest price drivers.</p>
                 </article>
             </div>
         </section>
+
+        <!-- Key findings -->
+        <div class="container narrow prose">
+            <section>
+                <h2><span class="step">Summary</span>Key findings</h2>
+                <ul class="checklist">
+                    <li><span><strong>Best model: Support Vector Regression</strong>, with R² 0.93 averaged over 50 train/test splits (best 0.95), out of five models compared.</span></li>
+                    <li><span><strong>Not overfitting:</strong> R² on training data was 0.95, close to the test result.</span></li>
+                    <li><span><strong>Typical error about 6%:</strong> on the 15 test houses shown below, predictions are off by about $11K on average, and by at most 14%.</span></li>
+                    <li><span><strong>Strongest price drivers:</strong> overall quality (correlation 0.81), neighbourhood (0.75), living area (0.73) and garage size (0.69).</span></li>
+                    <li><span><strong>Sales are seasonal:</strong> 50 to 67 houses sold a month in June and July, against about 10 in January.</span></li>
+                </ul>
+                <div class="callout">
+                    <p><strong>So what?</strong> A handful of features explains most of the price, so a seller or agent can get a solid first estimate from quality, location and size alone, and the summer peak is when most deals happen.</p>
+                </div>
+            </section>
+        </div>
 
         <!-- Write-up -->
         <article class="container narrow prose">
@@ -87,93 +97,63 @@
 
             <section>
                 <h2><span class="step">Step 2</span>Data cleaning</h2>
-                <p>The first step was to address inconsistencies in the data, such as missing values and outliers,
-                    which could negatively impact the accuracy of the prediction model. Tools like boolean masks were used for this purpose.</p>
-                <p>An example of outliers in house prices:</p>
+                <p>First I dealt with missing values and outliers, which would hurt the model's accuracy, using boolean masks. An example of outliers in house prices:</p>
                 <figure><img src="images/outlierssaleprice.jpg" alt="Scatter plot showing outliers in house sale prices" loading="lazy"></figure>
                 <p>Removing outliers using boolean masks:</p>
                 <figure><img src="images/booleanmaskoutliers.png" alt="Python code removing outliers with boolean masks" loading="lazy"></figure>
                 <p>Managing missing values:</p>
                 <figure><img src="images/managingmissing.png" alt="Python code handling missing values" loading="lazy"></figure>
-                <p>The following step involved converting string values, which are not readable by machine learning algorithms,
-                    into numerical ones. Common techniques like ordinal and one-hot encoding were applied.</p>
-                <p>Example of ordinal encoding:</p>
+                <p>Then I converted text values into numbers, which models can read, using ordinal and one-hot encoding. Ordinal encoding:</p>
                 <figure><img src="images/ordinalenc.png" alt="Python code for ordinal encoding" loading="lazy"></figure>
-                <p>And one-hot encoding, also known as 'dummies':</p>
+                <p>One-hot encoding, also known as 'dummies':</p>
                 <figure><img src="images/getdummies.png" alt="Python code for one-hot encoding with get_dummies" loading="lazy"></figure>
             </section>
 
             <section>
                 <h2><span class="step">Step 3</span>Data exploration</h2>
-                <p>Exploring the data is a crucial step as it provides insights into correlations between different
-                    variables and helps uncover valuable information about the business.
-                    For example, in the case of house sales, it was discovered that there is a
-                    seasonal pattern in the number of houses sold, with the highest number of deals occurring during the summer season.</p>
-                <p>The number of houses sold per month:</p>
+                <p>Exploration shows how the variables relate. House sales are seasonal: 50 to 67 sales a month in June and July, against about 10 in January:</p>
                 <figure><img src="images/housespermonth.png" alt="Chart of the number of houses sold per month" loading="lazy"></figure>
-                <p>And, of course, the most important part: the price. As seen in the image below,
-                    the average house price per month is inversely proportional to the number of
-                    houses sold that month. This illustrates the fundamental economic law of supply and demand:</p>
+                <p>The average price per month moves between about 155K and 225K, without a clear seasonal pattern (note that the axis starts at 150K):</p>
                 <figure><img src="images/pricespermonth.png" alt="Chart of the average house price per month" loading="lazy"></figure>
-                <p>Another step is to assess the normality of the target data, which is the sale price.
-                    It was found that house prices follow a normal distribution with
-                    a slight right skew, indicating that the data is more dispersed toward higher house prices:</p>
+                <p>The sale prices are right-skewed: most houses sell in the lower to middle range, with a long tail of expensive ones:</p>
                 <figure><img src="images/distributin.jpg" alt="Distribution of house sale prices" loading="lazy"></figure>
-                <p>A valuable tool for uncovering data interdependencies and trends about the business is a heatmap.
-                    The following image displays only the features most highly correlated with the sale price:</p>
+                <p>The heatmap shows the features most correlated with the sale price:</p>
                 <figure><img src="images/heatmap.png" alt="Heatmap of features most correlated with sale price" loading="lazy"></figure>
-                <p>From the shown heatmap, we can see that features such as 'overall quality of the finish,' 'ground living area,'
-                    and 'neighborhood' are highly correlated with the final sale price of the house.
-                    Therefore, they could be used to estimate the price.</p>
+                <p>Overall quality (0.81), neighbourhood (0.75) and living area (0.73) have the strongest link to the price.</p>
             </section>
 
             <section>
                 <h2><span class="step">Step 4</span>Feature engineering</h2>
-                <p>In this step, features to be used for training the predictive model are selected.
-                    The purpose of removing features is to prevent overfitting,
-                    which can lead to lower accuracy. Therefore, only features that have significance are kept.</p>
-                <p>I used an automated method, called step-wise selection, which returns the list of best features:</p>
+                <p>To avoid overfitting, I kept only the significant features, using step-wise selection:</p>
                 <figure><img src="images/featureeng.png" alt="Python code for feature selection" loading="lazy"></figure>
-                <p>As a result, only 36 out of 96 features were selected.</p>
+                <p>This kept 36 of the 96 features (after encoding).</p>
             </section>
 
             <section>
                 <h2><span class="step">Step 5</span>Hyperparameter tuning</h2>
-                <p>Before training the predictive model, the tuning of its main parameters must be done.
-                    To determine the values to which these parameters should be adjusted, I used a cross-validator's exhaustive search.
-                    This method is computationally intensive but ensures the selection of the best parameter combination.</p>
-                <p>Hyperparameter tuning is performed for each individual model. An example for Gradient Booster is shown:</p>
+                <p>I tuned each model's main parameters with an exhaustive cross-validated grid search. The example below is for Gradient Booster:</p>
                 <figure><img src="images/hypergradientbooster.png" alt="Hyperparameter tuning of the gradient boosting model" loading="lazy"></figure>
-                <p>The resulting sets of hyperparameters are used to adjust the house price prediction models.</p>
             </section>
 
             <section>
                 <h2><span class="step">Step 6</span>Training the model</h2>
-                <p>I selected five machine learning models and compared their performance based on accuracy for this project.
-                    The tested models include
-                    Linear Regression, K-Neighbors Regressor, Support Vector Regressor, Ridge Regression, and Gradient Booster.</p>
-                <p>The most accurate model was the Support Vector Regressor (SVR), with the Gradient Booster
-                    (GB) coming in a close second. Here is what the training of the model looks like, using the example of SVR:</p>
+                <p>I compared five models: Linear Regression, K-Neighbors, Support Vector Regression (SVR), Ridge Regression and Gradient Booster. SVR was the most accurate, with Gradient Booster a close second. Training the SVR model:</p>
                 <figure><img src="images/svrtrain.png" alt="Training the support vector regression model" loading="lazy"></figure>
-                <p>The trained SVR model can predict the final sale price of a house with an impressive average
-                    accuracy of 92%, while the maximum accuracy achieved in a good train/test split reaches 95%.</p>
+                <p>SVR explains about 93% of the variation in sale prices (R² 0.926 averaged over 50 train/test splits, best 0.950), and 0.951 on training data, so it generalises well. The error measures below are on scaled prices, not dollars:</p>
                 <figure><img src="images/SVRoutput.png" alt="Support vector regression model output" loading="lazy"></figure>
-                <p>Taking into account the irreducible error, associated, for example, with house price variability
-                    on the market, the achieved accuracy of the SVR prediction model is close to perfect.</p>
             </section>
 
             <section>
                 <h2><span class="step">Step 7</span>Visualizing the results</h2>
-                <p>In the final step, values predicted by the trained model are compared to the corresponding actual values from test data.
-                    In the following scatter plot, red dots represent actual values, while blue ones represent predicted values:</p>
+                <p>Predicted (blue) against actual (red) prices on test data:</p>
                 <figure><img src="images/svrcompchart.png" alt="Scatter plot of predicted versus actual house prices" loading="lazy"></figure>
-                <p>The similarity and accuracy of prediction is, perhaps, even more clear when comparing the numbers:</p>
+                <p>Comparing the numbers directly: across these 15 houses, predictions are off by about 6% (about $11K)
+                    on average, and by at most 14%:</p>
                 <figure><img src="images/svrcompnumb.png" alt="Table of predicted versus actual house prices" loading="lazy"></figure>
             </section>
 
             <div class="callout">
-                <p>To explore this project in greater detail, you are welcome to visit my
-                    <a target="_blank" rel="noopener" href="https://github.com/user763/dataanalysis/tree/main/HousePricePrediction">GitHub page</a>.</p>
+                <p>The full code is on <a target="_blank" rel="noopener" href="https://github.com/user763/dataanalysis/tree/main/HousePricePrediction">GitHub</a>.</p>
             </div>
         </article>
 

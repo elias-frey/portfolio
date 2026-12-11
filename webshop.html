@@ -19,6 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
     <link href="css/site.css" rel="stylesheet">
     <link rel="icon" href="images/logoicon.png">
 </head>
@@ -34,8 +35,8 @@
                 <a class="back-link" href="index.html#projects">&larr; All projects</a>
                 <p class="eyebrow">Data analysis</p>
                 <h1>Bicycle Webshop Performance</h1>
-                <p class="lead">This project serves as an example of how modern tools like Power BI
-                    can assist in visualizing data and generating valuable insights about the business.</p>
+                <p class="lead">A 3-page Power BI report that shows a bicycle webshop where its sales come from,
+                    who its customers are, and which products bring them in.</p>
                 <ul class="tags"><li>SQL Server</li><li>Power BI</li><li>DAX</li></ul>
             </div>
         </header>
@@ -43,9 +44,7 @@
         <!-- Overview -->
         <div class="container narrow">
             <h2>Project overview</h2>
-            <p>The database containing information about bicycle webshop transactions,
-                clients, and other descriptive data is stored in SQL Server. Using a series of SQL scripts, data was validated, cleaned,
-                and transformed, after which it was exported to Power BI for visualization purposes.</p>
+            <p>The webshop's sales, customer and product data sits in SQL Server. I cleaned and transformed it with SQL, then built the report in Power BI.</p>
         </div>
 
         <!-- Goal / Method / Result -->
@@ -54,96 +53,82 @@
                 <article class="summary-card reveal">
                     <span class="num">01</span>
                     <h3>Goal</h3>
-                    <p>Create an interactive interface for the sales department and strategic
-                        decision-makers that provides an overview of the webshop's
-                        performance and includes insights into the client base and the most demanded products.</p>
+                    <p>Give the sales team and management one place to see webshop performance, customers and best-selling products.</p>
                 </article>
                 <article class="summary-card reveal">
                     <span class="num">02</span>
                     <h3>Method</h3>
-                    <p>The data, stored on SQL Server, is managed through a series of SQL scripts before being exported
-                        to Power BI, where further analysis and design of a dashboard is done.</p>
+                    <p>SQL scripts to select and clean the data, then a Power BI data model, DAX measures and a 3-page report.</p>
                 </article>
                 <article class="summary-card reveal">
                     <span class="num">03</span>
                     <h3>Result</h3>
-                    <p>An interactive Power BI dashboard that consolidates data into a 3-page report.
-                        The main page is dedicated to an overview of business performance,
-                        the second to customer insights, and the third to details about the product range.</p>
+                    <p>An interactive 3-page report (overview, customers, products). It shows sales running about 15%
+                        over budget in the first half of 2022, driven by the US and Australia and by a new accessories range.</p>
                 </article>
             </div>
         </section>
+
+        <!-- Key findings -->
+        <div class="container narrow prose">
+            <section>
+                <h2><span class="step">Summary</span>Key findings</h2>
+                <ul class="checklist">
+                    <li><span><strong>Ahead of budget:</strong> sales of 6.65M in January to June 2022 against a 5.80M budget, about 15% (0.85M) over. The gap opened in March and widened in June.</span></li>
+                    <li><span><strong>Two markets carry the business:</strong> the US (2.2M) and Australia (1.8M) brought in about 60% of sales. Bikes are 93.5% of revenue.</span></li>
+                    <li><span><strong>Accessories changed the customer base:</strong> accessories only start selling in January 2022, and new customers jump from about 300 to about 1,100 a month at the same time.</span></li>
+                    <li><span><strong>Cheap items drive order volume:</strong> the most ordered products are a helmet (Sport-100, 2.10K orders) and a water bottle (1.56K). The Mountain-200 is the top bike, and mountain bikes are 41% of bike sales.</span></li>
+                    <li><span><strong>Mostly one-time buyers:</strong> 22.61K orders from 17.98K customers is about 1.26 orders per customer.</span></li>
+                </ul>
+                <div class="callout">
+                    <p><strong>So what?</strong> Accessories are the entry point for new customers, so keep them in stock and use them to bring first-time buyers back for a bike. Focus on the US and Australia. The sales-reason data is 85.6% "Other", so better tracking is needed before anyone can judge whether promotions work.</p>
+                </div>
+            </section>
+        </div>
 
         <!-- Write-up -->
         <article class="container narrow prose">
 
             <section>
                 <h2><span class="step">SQL</span>Data selection</h2>
-                <p>The first step was to select the data that is necessary for the report.</p>
-                <p>From a large database, only a few data tables were selected and processed with the help of SQL
-                    scripts, as stated above. Here is an example of how one of the datasets was managed with SQL script:</p>
+                <p>From a large database, I selected only the tables the report needs and cleaned each one with an SQL script, like this one:</p>
                 <figure><img src="images/SQL_script_example.png" alt="SQL script example for data selection" loading="lazy"></figure>
-                <p>Similar procedures were done for all other selected data tables.
-                    The outputs of these SQL scripts were then saved as separate data tables and imported into Power BI.</p>
+                <p>The outputs were saved as separate tables and imported into Power BI.</p>
             </section>
 
             <section>
                 <h2><span class="step">Power BI</span>Data model</h2>
-                <p>After importing the data tables into Power BI, the next step was to establish
-                    connections between them. These connections determine how data is
-                    transmitted. Upon completion, I arrived at the following data model:</p>
+                <p>In Power BI, I connected the tables into this data model. The separate table on the right holds the DAX measures:</p>
                 <figure><img src="images/powerbi_model.jpg" alt="Power BI data model" loading="lazy"></figure>
-                <p>The unconnected table on the right represents some of the additional "measures"
-                    I took for the project.</p>
             </section>
 
             <section>
                 <h2><span class="step">Power BI</span>Measures in DAX</h2>
-                <p>As mentioned earlier, the 'Key Measures' table represents the calculations necessary
-                    to uncover hidden patterns in the data. These measures are essentially complex functions
-                    and are written in the DAX programming language.</p>
-                <p>Here's an example of one of my calculations, which represents the total investment made
-                    for purchasing product inventory that was never ordered by customers:</p>
+                <p>The measures are written in DAX. This one calculates the cost of stock that customers never ordered:</p>
                 <figure><img src="images/DAX_example.png" alt="DAX measure example" loading="lazy"></figure>
-                <p>Once the tables are interconnected and the calculations are ready,
-                    all that's left to do is create an interactive, easy-to-understand report.</p>
             </section>
 
             <section>
                 <h2><span class="step">Dashboard</span>Overview</h2>
-                <p>The report comprises three dashboard pages. Each dashboard includes a
-                    navigation menu that facilitates seamless transitions between pages.
-                    Additionally, each page is equipped with filters
-                    that enable the selection of a specific data period for the entire dashboard in a user-friendly manner.</p>
-                <p>The initial page of the report is titled 'Overview.' The navigation menu is positioned on
-                    the left side of the page, with date filters located at the top. Here is how it looks:</p>
+                <p>Each of the three pages has a navigation menu on the left and date filters at the top. The overview page, here filtered to January to June 2022, shows sales against budget, sales by market and category, and order and customer counts:</p>
                 <figure class="wide"><img src="images/dashboard_overview.jpg" alt="Power BI dashboard: overview page" loading="lazy"></figure>
-                <p>As we can observe, the 'Overview' page is currently selected in the navigation menu, along with the months
-                    of January to July 2022 in the date filters. The 'Overview' page provides key figures related to the webshop's
-                    performance, including total sales, markets breakdown, top-selling products, and more.</p>
             </section>
 
             <section>
                 <h2><span class="step">Dashboard</span>Customer details</h2>
-                <p>Another page of the report is dedicated to information about webshop customers:</p>
+                <p>The customer page shows average revenue per customer, buyer personas, top customers and new customers per month. Two extra slicers filter by country and product category:</p>
                 <figure class="wide"><img src="images/dashboard_customer.jpg" alt="Power BI dashboard: customer details page" loading="lazy"></figure>
-                <p>On the customer details page, important KPIs such as Customer Retention and Average Revenue per
-                    Customer are presented, along with other infographics, including buyer personas.</p>
-                <p>In addition, just below the navigation menu, we introduced two new slicers. They allow for
-                    narrowing down the investigation to a specific country and/or product category.</p>
             </section>
 
             <section>
                 <h2><span class="step">Dashboard</span>Product details</h2>
-                <p>Lastly, a page dedicated to the variety of products:</p>
+                <p>The product page shows the most ordered products, orders per month by category, and the size of the product range:</p>
                 <figure class="wide"><img src="images/dashboard_product.jpg" alt="Power BI dashboard: product details page" loading="lazy"></figure>
-                <p>On the product details page, you'll find information on popular products and the revenue they've generated.
-                    This page also showcases the variety of products available in different categories.</p>
             </section>
 
             <div class="callout">
-                <p>If you'd like to discuss creating a custom dashboard for your company, please don't hesitate to
-                    <a href="index.html#contact">reach out to me</a>.</p>
+                <p>Questions about this project, or how I work with data in a service and sales role?
+                    Feel free to <a href="index.html#contact">reach out to me</a>.</p>
             </div>
         </article>
 
